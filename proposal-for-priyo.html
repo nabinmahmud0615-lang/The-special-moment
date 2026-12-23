@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#2b0718">
+<title>একটি বিশেষ প্রশ্ন | For My Priyo</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--rose:#ff557f;--pink:#ff9cbd;--wine:#4a0d2b;--cream:#fff4f5;--gold:#f5d7a1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:'Hind Siliguri',system-ui,sans-serif;background:radial-gradient(ellipse at 50% 0%,#782044 0%,#3b0a25 42%,#170611 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#ffd8e5 1px,transparent 1.5px),radial-gradient(#ff8fb0 1px,transparent 1.5px);background-size:46px 46px,71px 71px;background-position:0 0,22px 31px;z-index:0}
+.glow{position:fixed;width:330px;height:330px;border-radius:50%;filter:blur(75px);opacity:.2;pointer-events:none;z-index:0;background:#ff4c83;top:15%;left:-180px}.glow.two{background:#e72e72;left:auto;right:-190px;top:60%}
+main{position:relative;z-index:1;width:min(92%,700px);margin:auto;padding:30px 0 70px;text-align:center}
+.topline{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#ffc4d5}
+h1,h2{font-family:'Playfair Display','Hind Siliguri',serif}
+h1{font-size:clamp(38px,9vw,68px);line-height:1.05;margin:15px 0;color:#ffe2eb;text-shadow:0 5px 30px #ff5b963b}h1 span{display:block;color:#ff8fb1;font-size:.72em;margin-top:8px}
+.lead{max-width:520px;margin:18px auto;color:#f4cbd8;line-height:1.9;font-size:16px}.rose-line{color:#ff8eac;letter-spacing:9px;font-size:23px;margin:18px 0}
+.panel{background:linear-gradient(145deg,#ffffff12,#ffffff07);border:1px solid #ffc4d52e;border-radius:26px;box-shadow:0 20px 70px #09020b66,inset 0 1px #ffffff16;backdrop-filter:blur(10px);padding:26px 20px;margin:24px auto}
+.gift-area{padding:24px 10px 10px}.gift-btn{border:0;background:none;color:inherit;cursor:pointer;padding:12px;display:block;margin:auto;filter:drop-shadow(0 12px 22px #ff5a8c55);animation:float 3s ease-in-out infinite}
+.gift-box{position:relative;width:150px;height:112px;margin:28px auto 8px;border-radius:8px 8px 18px 18px;background:linear-gradient(135deg,#ff8db1,#c91e5c);box-shadow:inset -12px -12px 22px #760d3a55}
+.gift-box:before{content:"";position:absolute;left:61px;top:0;width:28px;height:112px;background:linear-gradient(90deg,#ffe7b4,#f7c96f)}
+.gift-lid{position:absolute;z-index:2;width:172px;height:31px;left:-11px;top:-20px;border-radius:8px;background:linear-gradient(135deg,#ffb5ca,#ed5487);transition:transform .8s,top .8s}
+.gift-bow{position:absolute;z-index:3;left:54px;top:-48px;width:42px;height:32px;border:9px solid #f9d78f;border-radius:50% 50% 8px 50%;transform:rotate(-25deg)}
+.gift-bow:after{content:"";position:absolute;width:42px;height:32px;left:18px;top:-7px;border:9px solid #f9d78f;border-radius:50% 50% 50% 8px;transform:rotate(48deg)}
+.open .gift-lid{top:-55px;transform:rotate(-18deg) translateX(-20px)}.tap{color:#ffd0dd;font-size:14px;margin-top:14px}
+button{font:inherit}.primary{border:0;border-radius:999px;padding:13px 24px;color:#4a0d2b;background:linear-gradient(135deg,#ffe4ec,#ff9fbd);font-weight:700;box-shadow:0 8px 28px #ff669644;cursor:pointer;transition:transform .2s}
+.primary:active,.gift-btn:active{transform:scale(.97)}.secondary{border:1px solid #ffc0d4a6;border-radius:999px;padding:12px 20px;color:#ffe5ed;background:#ffffff0c;cursor:pointer}
+.hidden{display:none!important}.reveal{animation:rise .8s ease both}.letter{max-width:570px;text-align:left;margin:0 auto;color:#ffe5ec;line-height:2;font-size:16px;white-space:pre-line}
+.letter h2{text-align:center;color:#ffacc4;font-size:29px;margin:0 0 20px}.signature{text-align:right;color:#ffc0d2;font-weight:600;margin-top:20px}
+.question{font-size:clamp(25px,6vw,38px);line-height:1.45;color:#ffe0e9;margin:12px 0 20px}.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.answer{margin:22px auto 0;max-width:500px;color:#ffd6e1;line-height:1.9}.rose{position:fixed;z-index:0;top:-40px;pointer-events:none;animation:fall linear forwards;opacity:.8}
+footer{color:#d99aad;font-size:12px;margin-top:32px;letter-spacing:.5px}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(420deg);opacity:0}}
+@media(max-width:480px){main{padding-top:24px}.panel{padding:22px 16px;border-radius:22px}.lead{font-size:15px}.letter{font-size:15px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body><div class="glow"></div><div class="glow two"></div>
+<main>
+<div class="topline">A little thing from my heart</div>
+<h1>প্রিয় মানুষ<span>তোমার জন্য… 🌹</span></h1>
+<p class="lead">আজকের এই ছোট্ট আয়োজনটা শুধু তোমার জন্য। কিছু কথা আছে, যেগুলো মুখে বলতে একটু লজ্জা লাগে—তাই যত্ন করে এখানে লিখে রাখলাম।</p>
+<div class="rose-line">✿ ❀ 🌹 ❀ ✿</div>
+<section class="panel gift-area" id="giftPanel">
+<p style="margin:0;color:#ffd1de">তোমার জন্য ছোট্ট একটি উপহার</p>
+<button class="gift-btn" id="giftBtn" aria-label="গিফট বক্স খুলুন"><div class="gift-box"><div class="gift-lid"></div><div class="gift-bow"></div></div></button>
+<div class="tap" id="tapText">গিফট বক্সটিতে আলতো করে স্পর্শ করো 💗</div>
+<button class="primary" id="openBtn" style="margin-top:17px">উপহারটি খুলে দেখি</button>
+</section>
+<section class="panel hidden" id="letterPanel">
+<div class="letter"><h2>প্রিয়, ❤️</h2>
+তোমার সঙ্গে পরিচয়টা হয়তো খুব সাধারণভাবেই হয়েছিল। কিন্তু সময়ের সঙ্গে তোমার কথা, তোমার সরলতা, তোমার হাসি আর ছোট ছোট অভিমান আমার কাছে আলাদা গুরুত্ব পেতে শুরু করেছে।
+
+আমি জানি, কাউকে ভালো লাগা আর তাকে জীবনের সঙ্গী হিসেবে বেছে নেওয়া এক কথা নয়। তাই আমি তাড়াহুড়ো করে কোনো বড় প্রতিশ্রুতি দিতে চাই না।
+
+আমি চাই, আমরা ধীরে ধীরে একে অপরকে আরও ভালোভাবে জানি। আনন্দের দিনে যেমন পাশে থাকব, তেমনি কঠিন সময়েও যেন একে অপরের কথা শুনতে পারি। আমাদের সম্পর্কের ভিত হোক বিশ্বাস, সম্মান, সততা আর যত্ন।
+
+আমার ইচ্ছা—যদি আমাদের দুজনের মন মিলে যায়, তাহলে একদিন পরিবারের দোয়া ও সম্মতি নিয়ে এই পথচলাকে বিয়ের সুন্দর পরিণতি দিতে চাই।
+<div class="signature">— তোমার Nabin 🌹</div></div>
+<div style="text-align:center;margin-top:24px"><button class="primary" id="questionBtn">আরও একটি কথা আছে…</button></div>
+</section>
+<section class="panel hidden" id="questionPanel">
+<div class="rose-line">🌹 💗 🌹</div><div class="topline">A question from my heart</div>
+<h2 class="question">প্রিয়, তুমি কি আমার সঙ্গে বিশ্বাস, সম্মান আর ভালোবাসা নিয়ে জীবনের এই পথচলাটা শুরু করতে চাও?</h2>
+<p style="color:#f2c4d2;line-height:1.8">তোমার উত্তর দেওয়ার জন্য কোনো তাড়া নেই। নিজের মনকে সময় দিও—তোমার অনুভূতি ও সিদ্ধান্ত আমার কাছে সম্মানের।</p>
+<div class="actions"><button class="primary" id="yesBtn">হ্যাঁ, আমিও চাই ❤️</button><button class="secondary" id="timeBtn">আমাকে একটু সময় দাও 🌸</button></div>
+<p class="answer hidden" id="answer"></p>
+</section>
+<footer>Made with care, honesty & a little courage · Nabin</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function show(el){el.classList.remove('hidden');el.classList.add('reveal')}
+function openGift(){if(!$('letterPanel').classList.contains('hidden'))return;$('giftPanel').classList.add('open');$('tapText').textContent='তোমার জন্য লেখা কয়েকটি কথা…';setTimeout(()=>{show($('letterPanel'));$('letterPanel').scrollIntoView({behavior:'smooth',block:'center'})},550);petals(22)}
+$('giftBtn').addEventListener('click',openGift);$('openBtn').addEventListener('click',openGift);
+$('questionBtn').addEventListener('click',()=>{show($('questionPanel'));$('questionPanel').scrollIntoView({behavior:'smooth',block:'center'});petals(18)});
+$('yesBtn').addEventListener('click',()=>{const a=$('answer');a.textContent='তোমার এই উত্তরটা আমার কাছে অনেক মূল্যবান। চলো, ধীরে ধীরে সুন্দর একটা গল্প তৈরি করি—দুজনের সম্মান, বিশ্বাস আর যত্ন দিয়ে। ❤️';a.classList.remove('hidden');a.classList.add('reveal');petals(28)});
+$('timeBtn').addEventListener('click',()=>{const a=$('answer');a.textContent='অবশ্যই। কোনো তাড়া নেই, প্রিয়। নিজের মতো করে ভেবে নিও। তোমার স্বস্তি আর সিদ্ধান্তই সবচেয়ে গুরুত্বপূর্ণ। 🌸';a.classList.remove('hidden');a.classList.add('reveal')});
+function petals(n){const symbols=['🌹','🌸','💗','✿'];for(let i=0;i<n;i++){const p=document.createElement('span');p.className='rose';p.textContent=symbols[Math.floor(Math.random()*symbols.length)];p.style.left=Math.random()*100+'vw';p.style.fontSize=(14+Math.random()*16)+'px';p.style.animationDuration=(5+Math.random()*5)+'s';p.style.setProperty('--drift',(Math.random()*180-90)+'px');document.body.appendChild(p);setTimeout(()=>p.remove(),10500)}}
+setInterval(()=>{if(!document.hidden){const p=document.createElement('span');p.className='rose';p.textContent=Math.random()>.5?'🌸':'🌹';p.style.left=Math.random()*100+'vw';p.style.fontSize='15px';p.style.animationDuration='9s';p.style.setProperty('--drift',(Math.random()*100-50)+'px');document.body.appendChild(p);setTimeout(()=>p.remove(),9500)}},1600);
+</script></body></html>
